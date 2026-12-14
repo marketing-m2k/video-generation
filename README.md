@@ -2,7 +2,7 @@
 
 Make GrowXQ learning videos (1-2 minutes, 1920x1080, 30 fps, English) by asking Claude Code. The repo holds the rules, skills, engine, brand and past work, so every teammate's Claude follows the same process and quality bar.
 
-Admin: marketing-m2k. Viewer: professionals new to tech and AI, mainly finance, tax and legal.
+Admin: marketing-m2k. **Full rules for users and for Claude: see `GUIDE.md`.** Viewer: professionals new to tech and AI, mainly finance, tax and legal.
 
 ## 1. Setup (once per machine)
 1. Install: **Node 20+**, **ffmpeg** (with ffprobe), **Git** and **Git LFS**, **Python 3** (for the sound-effect tool), **Google Chrome**, and Claude Code. Windows is needed for screen recording.
