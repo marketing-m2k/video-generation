@@ -37,3 +37,11 @@ Needs Node 20+, ffmpeg/ffprobe, and (for recording) Windows PowerShell and Chrom
 ## Keeping this repo current (admin: marketing-m2k)
 - When the admin gives comments, new rules or changes, update the matching skill under `.claude/skills/growxq-*` (and `feedback-log.md`), commit with a clear message, and push to `origin main` as `marketing-m2k` only.
 - Finished videos go in `Final files/<video>/` with Production log and `QA/`; add them to `references/video-history.md`.
+
+## API keys and voice
+- Before any voice step, check `C:\Users\<user>\.growxq\.env` for `SMALLEST_API_KEY`. If it is missing, ask the teammate for their Smallest.ai key and save it there (never in the repo, never printed). With a Smallest.ai key the house voice is `reva`, model `lightning_v3.1_pro`, speed 0.88. Sarvam is the alternative (`SARVAM_API_KEY`).
+- Still ask provider and voice name once per video, as the rules say.
+
+## Keeping this repo current (admin: marketing-m2k)
+- When the admin gives comments, new rules or changes, update the matching skill under `.claude/skills/growxq-*` (and `feedback-log.md`), commit with a clear message, and push to `origin main` as `marketing-m2k` only.
+- Finished videos go in `Final files/<video>/` with Production log and `QA/`; add them to `references/video-history.md`.
