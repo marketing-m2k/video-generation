@@ -63,6 +63,9 @@ In `Final files/<video-name>/`: the mp4, the SRT captions, the thumbnail, `Produ
 - Do not always use black. Vary the theme between videos and vary the accent colour. Propose the theme in the pre-go package.
 - Every end card carries the GrowXQ logo and the Instagram, LinkedIn and YouTube icons, with the follow line, so videos stay consistent. Music must not stop under the end card.
 
+### Order of work (strict)
+Do every step in the pipeline order, one at a time, and finish each before starting the next. Never skip, merge, reorder or run ahead (for example no voice or captures before GO, no assembly before the owner has reviewed the parts, no QA sign-off before the real frames are checked). At the end of each step give a one-line status (done / running / next). If a step fails, fix it and re-run that step before moving on. If the owner changes something, go back to the earliest affected step and redo the steps after it in order.
+
 ### B3. Pipeline (no skipping)
 1. Research with source URLs. 2. Concept and 3 hooks with a recommendation. 3. Script, voice-ready. 4. Storyboard whose total time matches the voiceover. 5. Pre-go package in chat, then **STOP until GO**. 6. Voice: ask provider and voice name every video, auditions, pick, one full generation. 7. Real captures and licensed assets, logged. 8. Scenes, assembly and captions in Remotion. 9. Sound and mix. 10. QA. 11. Fix (max 3 loops). 12. Packaging. 13. Deliver to `Final files/<name>/` with a timecoded plan table.
 - No captures, voice generation or renders before GO. Never publish, upload or send without explicit OK.

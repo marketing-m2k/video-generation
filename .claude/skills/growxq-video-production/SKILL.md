@@ -60,3 +60,6 @@ Apply, do not just read: `motion-doctrine` first, then `motion-graphics`, `fx`, 
 
 ## Before saying "done" on anything
 Run the checklist in `references/rules.md` section "Pre-render checklist" and the QA skill. State findings with numbers (runtime, LUFS, peak, fps, worst voice gap, frames inspected).
+
+## Order of work (strict)
+Do every step in the pipeline order, one at a time, and finish each before starting the next. Never skip, merge, reorder or run ahead (for example no voice or captures before GO, no assembly before the owner has reviewed the parts, no QA sign-off before the real frames are checked). At the end of each step give a one-line status (done / running / next). If a step fails, fix it and re-run that step before moving on. If the owner changes something, go back to the earliest affected step and redo the steps after it in order.

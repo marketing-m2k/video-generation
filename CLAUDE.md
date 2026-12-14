@@ -31,6 +31,9 @@ node scripts/make-vo.mjs my-video --dry        # free timing check
 ```
 Needs Node 20+, ffmpeg/ffprobe, and (for recording) Windows PowerShell and Chrome. See `README.md`.
 
+## Order of work (strict)
+Do every step in the pipeline order, one at a time, and finish each before starting the next. Never skip, merge, reorder or run ahead (for example no voice or captures before GO, no assembly before the owner has reviewed the parts, no QA sign-off before the real frames are checked). At the end of each step give a one-line status (done / running / next). If a step fails, fix it and re-run that step before moving on. If the owner changes something, go back to the earliest affected step and redo the steps after it in order.
+
 ## API keys and voice
 - Before any voice step, check `C:\Users\<user>\.growxq\.env` for `SMALLEST_API_KEY`. If it is missing, ask the teammate for their Smallest.ai key and save it there (never in the repo, never printed). With a Smallest.ai key the house voice is `reva`, model `lightning_v3.1_pro`, speed 0.88. Sarvam is the alternative (`SARVAM_API_KEY`).
 - Still ask provider and voice name once per video, as the rules say.
