@@ -1,0 +1,211 @@
+1
+00:00:00,200 --> 00:00:03,343
+Every month, you explain the same thing to your AI.
+
+2
+00:00:03,843 --> 00:00:05,275
+Use these headings.
+
+3
+00:00:05,625 --> 00:00:06,251
+Keep it short.
+
+4
+00:00:06,601 --> 00:00:08,320
+Tell the client what's still missing.
+
+5
+00:00:08,670 --> 00:00:09,717
+And next month?
+
+6
+00:00:10,416 --> 00:00:11,865
+You type it all again.
+
+7
+00:00:12,216 --> 00:00:14,285
+What if you only had to say it once?
+
+8
+00:00:15,385 --> 00:00:17,153
+That's what a Claude Skill does.
+
+9
+00:00:17,753 --> 00:00:20,629
+A skill is a set of instructions you save once.
+
+10
+00:00:21,080 --> 00:00:23,709
+It tells Claude how to do one particular
+
+11
+00:00:23,709 --> 00:00:24,629
+job, your way.
+
+12
+00:00:25,129 --> 00:00:27,598
+Think of training a new colleague.
+
+13
+00:00:28,049 --> 00:00:31,006
+You show them once how your client update is
+
+14
+00:00:31,006 --> 00:00:33,359
+done, and after that, you just ask.
+
+15
+00:00:34,458 --> 00:00:36,386
+You don't even have to remind Claude.
+
+16
+00:00:36,886 --> 00:00:39,552
+When you ask for something, it checks your
+
+17
+00:00:39,552 --> 00:00:42,599
+skills, picks the one that fits, and follows it.
+
+18
+00:00:43,100 --> 00:00:45,774
+If none of them fit, it answers as usual.
+
+19
+00:00:46,873 --> 00:00:48,029
+So how do you make one?
+
+20
+00:00:48,529 --> 00:00:49,876
+You just talk to Claude.
+
+21
+00:00:50,677 --> 00:00:53,512
+Start by saying: help me make a skill for my
+
+22
+00:00:53,512 --> 00:00:54,929
+monthly client update.
+
+23
+00:00:55,529 --> 00:00:57,160
+Claude asks a few questions.
+
+24
+00:00:57,510 --> 00:00:58,621
+What should it look like?
+
+25
+00:00:58,971 --> 00:01:00,475
+Where do the details come from?
+
+26
+00:01:00,825 --> 00:01:02,058
+What tone do you want?
+
+27
+00:01:02,507 --> 00:01:04,072
+Which sections do you include?
+
+28
+00:01:04,972 --> 00:01:06,417
+You just pick your answers.
+
+29
+00:01:07,117 --> 00:01:09,624
+Claude writes the skill, and you save it.
+
+30
+00:01:10,124 --> 00:01:11,608
+You don't write any code.
+
+31
+00:01:14,008 --> 00:01:15,641
+Now it's next month.
+
+32
+00:01:16,141 --> 00:01:18,922
+Open a new chat, paste your notes, and type
+
+33
+00:01:18,922 --> 00:01:21,056
+one line: make the client update.
+
+34
+00:01:21,756 --> 00:01:22,202
+Look.
+
+35
+00:01:23,002 --> 00:01:25,463
+A short email, with every section you
+
+36
+00:01:25,463 --> 00:01:28,324
+picked, from the wins to next month's plan.
+
+37
+00:01:28,824 --> 00:01:31,292
+And it flagged the missing bank statement.
+
+38
+00:01:31,992 --> 00:01:33,516
+Want to pick the skill yourself?
+
+39
+00:01:34,016 --> 00:01:35,982
+Type a slash, then its name.
+
+40
+00:01:37,882 --> 00:01:39,227
+What else could be a skill?
+
+41
+00:01:39,727 --> 00:01:40,854
+Checking a contract.
+
+42
+00:01:41,304 --> 00:01:42,638
+Writing meeting minutes.
+
+43
+00:01:43,088 --> 00:01:44,826
+Replying to a client's question.
+
+44
+00:01:45,326 --> 00:01:47,952
+Anything you do the same way, again and again.
+
+45
+00:01:49,052 --> 00:01:50,277
+Two things to remember.
+
+46
+00:01:50,777 --> 00:01:53,167
+Claude can still get things wrong, so read
+
+47
+00:01:53,167 --> 00:01:54,419
+it before you send it.
+
+48
+00:01:55,119 --> 00:01:58,204
+And only use skills from people you trust.
+
+49
+00:01:58,704 --> 00:02:00,368
+Never put passwords in one.
+
+50
+00:02:01,468 --> 00:02:04,559
+Explain it once, and use it every time.
+
+51
+00:02:05,159 --> 00:02:07,847
+Pick one job you repeat, and make your first
+
+52
+00:02:07,847 --> 00:02:08,825
+skill this week.
+
+53
+00:02:09,425 --> 00:02:11,676
+Follow GrowXQ for the next lesson.

@@ -24,10 +24,10 @@ Hooks (3, one recommended) | story shape and why | full timed script (emotional,
 The owner revised pre-go packages several times (v4, v5, v6 on the Claude Skills film). Expect that. Each version replaces the last; keep old versions in the project docs folder.
 
 ## Free checks you can do before GO
-`node kit/scripts/lint-script.mjs <slug>` (script rules) and `node kit/scripts/make-vo.mjs <slug> --dry` (silent placeholder audio with estimated timing, to verify the storyboard length and find lag gaps). Neither spends anything or contacts a service.
+`node "Tools and downloads/growxq-remotion/scripts/lint-script.mjs" <slug>` (script rules) and `node "Tools and downloads/growxq-remotion/scripts/make-vo.mjs" <slug> --dry` (silent placeholder audio with estimated timing, to verify the storyboard length and find lag gaps). Neither spends anything or contacts a service.
 
 ## Parts workflow
-`node kit/scripts/parts.mjs <slug> render 4` renders only Part 4 into `Final files/<slug>/Parts/part4.mp4`. The owner reviews parts and sends comments by part and timestamp. Fix those parts only. When the owner says GO, `parts.mjs <slug> assemble` joins them (re-encoded so no timing gaps), mixes sound and writes the mp4 and SRT.
+`node "Tools and downloads/growxq-remotion/scripts/parts.mjs" <slug> render 4` renders only Part 4 into `Final files/<slug>/Parts/part4.mp4`. The owner reviews parts and sends comments by part and timestamp. Fix those parts only. When the owner says GO, `parts.mjs <slug> assemble` joins them (re-encoded so no timing gaps), mixes sound and writes the mp4 and SRT.
 
 ## Review comments from the owner or team
 Timestamps like "1.16 to 1.19" mean minutes:seconds. Convert them to the part and the voice-relative time before touching anything (`part start + pre + voice time`), find the cause (usually a long gap, dead scroll or abrupt join), fix the cause rather than the symptom, and say what changed. Log the revision in the production log and in `references/feedback-log.md` when it implies a new standing rule.

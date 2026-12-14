@@ -12,7 +12,7 @@
 - **[style]** Work from the owner's own reference videos for launch films, and show a 15 s sample before the full build. This is how the SaaS launch film was approved ("team appreciated").
 - **[fonts]** In HTML/CSS never name a font-family `Serif`/`Sans-serif`/`Monospace` (you silently get Times).
 - **[remotion]** `remotion still` bundles on every call (about 10 s each); batch stills. The entry file must contain `registerRoot` itself. A component that calls `useCurrentFrame()` inside a long film must be wrapped in `<Sequence from={globalStart}>`. Check entry, middle and exit frames of every component in the FILM.
-- **[music]** Synthesise music locally (`kit/scripts/synth-music.mjs`); two mp3s of unknown licence were not used. Pixabay "lnplusmusic" was used once (Content ID not checked). Prefer synthesised.
+- **[music]** Synthesise music locally (`Tools and downloads/growxq-remotion/scripts/synth-music.mjs`); two mp3s of unknown licence were not used. Pixabay "lnplusmusic" was used once (Content ID not checked). Prefer synthesised.
 - **[claims]** Check marketing claims against the live site before publishing a launch film (offer length, "free" wording, features marked "coming soon", checkout totals).
 
 ## From the Hermes-era `LESSONS.md` (kept; some tooling names differ)

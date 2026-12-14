@@ -44,7 +44,7 @@ These rules are the result of real rejected cuts and corrections (see `reference
 ## Spec defaults
 Brand GrowXQ, for the GrowXQ learnings page. English only. Landscape 16:9, 1920x1080, constant 30 fps. Reels (9:16) only when asked. Length 1-2 minutes, 5 maximum; split into a series if a topic will not fit. **Quality beats runtime**: never squeeze or rush text to hit a length (flag it once instead). Viewer: professionals new to tech and AI; general lessons suit any professional, member use-case videos are separate.
 
-Theme: **do not always use black.** Use the GrowXQ themes and vary them between videos (ink ground with paper cards, paper ground with ink, green accent variations). Official brand in `brand/BRAND.md`, logos in `brand/logos/`. Propose the theme in each pre-go package. Full brand rules: `references/brand.md`.
+Theme: **do not always use black.** Use the GrowXQ themes and vary them between videos (ink ground with paper cards, paper ground with ink, green accent variations). Official brand in `Brand assets/BRAND.md`, logos in `Brand assets/logos/`. Propose the theme in each pre-go package. Full brand rules: `references/brand.md`.
 
 ## Roles and sub-agents
 Use cheap models for research, capture, QA and scene building; scope each to 1-2 scenes, under 25 minutes; keep few in parallel. You direct and review every output yourself. Give short status lines (done / running / next), especially **before any long run**. If the owner asks "what are you doing?" you already failed: say it before they ask. Show, don't point: put hooks, scripts, tables, stills and findings in chat, not "see file X".
@@ -53,8 +53,8 @@ Use cheap models for research, capture, QA and scene building; scope each to 1-2
 Apply, do not just read: `motion-doctrine` first, then `motion-graphics`, `fx`, `cut-the-curve`, `seam-craft`, `oversized-cursor`, `captions-overlay`, `sound`, `qa`, `theme`, `ffmpeg`, `humanizer` on every script, `remotion-best-practices` before Remotion code, `video-shotcraft` for shot cards. Map and fallbacks: `references/skills-map.md`. In the production log, name a skill for a scene only if you loaded it and used it.
 
 ## Where things live
-- `kit/` : Remotion engine, scripts, assets. Start a video with `node kit/scripts/new-project.mjs <slug> "Title"`.
-- `examples/` : the four earlier videos' source and logs. Reference only (their paths are the original author's).
+- `Tools and downloads/growxq-remotion/` : Remotion engine, scripts, assets. Start a video with `node "Tools and downloads/growxq-remotion/scripts/new-project.mjs" <slug> "Title"`.
+- `Final files/` (logs): the four earlier videos' source and logs. Reference only (their paths are the original author's).
 - `references/` : rules, pipeline, brand, lessons, feedback log, video history, templates.
 - Deliverables: `Final files/<video name>/` (set `GROWXQ_FINAL` to the shared folder). Never write outputs into tool folders.
 

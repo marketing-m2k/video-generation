@@ -1,6 +1,6 @@
 # GrowXQ video rules (merged, newest wins)
 
-Sources merged: the owner's `OWNER_RULES.md` (written for a previous agent system), `LESSONS.md`, the pipeline notes, and every chat instruction and review comment from 2026-12-04 to 2026-12-14. Originals are kept unchanged in `examples/docs/original-rules/`. Where two sources disagree, the newer one is used and the change is dated.
+Sources merged: the owner's `OWNER_RULES.md` (written for a previous agent system), `LESSONS.md`, the pipeline notes, and every chat instruction and review comment from 2026-12-04 to 2026-12-14. Originals are kept unchanged in `Tools and downloads/owner-rules/`. Where two sources disagree, the newer one is used and the change is dated.
 
 ## 1. How to work with the owner
 - Owner = GrowXQ founder, treated as the client. Talks only to the lead (you). Never escalate sub-agent questions to the owner.
@@ -31,7 +31,7 @@ Sources merged: the owner's `OWNER_RULES.md` (written for a previous agent syste
 
 ## 4. Theme and brand (changed 2026-12-08)
 - Do not always use black. Use the GrowXQ themes and vary them between videos; vary the accent too. Propose the theme in each pre-go package.
-- Official brand: `brand/BRAND.md` (growxq.com/brand): green #00A682, ink #0B0B0C, paper #EFEEE7, white; Cormorant Garamond headlines, Geist text and captions. Follow its logo rules. The older teal/cream/Instrument Serif brand is outdated: never use it.
+- Official brand: `Brand assets/BRAND.md` (growxq.com/brand): green #00A682, ink #0B0B0C, paper #EFEEE7, white; Cormorant Garamond headlines, Geist text and captions. Follow its logo rules. The older teal/cream/Instrument Serif brand is outdated: never use it.
 - Set `font-variant-numeric: lining-nums` on serif numbers (otherwise "0%" reads as "o%").
 - End card (standard, every video): the GrowXQ logo, "Follow GrowXQ for the next lesson", and one-colour Instagram, LinkedIn and YouTube glyphs. The music keeps playing under it and the end card holds. Account links go in the description, not on screen.
 
@@ -60,7 +60,7 @@ Sources merged: the owner's `OWNER_RULES.md` (written for a previous agent syste
 - Inspect SRT cue durations at edit boundaries (a cue can straddle inserted silence).
 - Sound effects: use `earshot` wherever one is needed. You cannot hear them: check duration and loudness and let the owner judge. Check each sound's and music track's licence. Do not reuse old files and claim they are new.
 - Mix: voice -14 LUFS, music about 24 dB under the voice, SFX on impact frames, true peak below -1 dB. Music must not stop under the end card.
-- Mixkit business and law clips are mostly personal-use only (forbidden for GrowXQ): check the item page's licence. Prefer synthesised music made in this repo (`kit/scripts/synth-music.mjs`).
+- Mixkit business and law clips are mostly personal-use only (forbidden for GrowXQ): check the item page's licence. Prefer synthesised music made in this repo (`Tools and downloads/growxq-remotion/scripts/synth-music.mjs`).
 
 ## 8. Lag rule (owner team review, 2026-12-14)
 - No voice pause longer than about 1.8 s over a moving screen take. No dead scrolling, no scrolling back and forth, no sections where the screen moves and nothing is said.

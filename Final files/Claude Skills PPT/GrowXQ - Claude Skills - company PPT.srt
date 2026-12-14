@@ -1,0 +1,259 @@
+1
+00:00:00,200 --> 00:00:02,620
+Ask Claude for a presentation on Monday.
+
+2
+00:00:03,120 --> 00:00:04,074
+It looks fine.
+
+3
+00:00:04,974 --> 00:00:06,861
+Ask for the same thing on Thursday,
+
+4
+00:00:06,861 --> 00:00:09,610
+and it looks like it came from a different company.
+
+5
+00:00:10,410 --> 00:00:12,723
+Different fonts. Different colors.
+
+6
+00:00:12,723 --> 00:00:13,812
+Different order.
+
+7
+00:00:14,312 --> 00:00:15,759
+Claude isn't being careless.
+
+8
+00:00:16,159 --> 00:00:17,424
+It just doesn't know how
+
+9
+00:00:17,424 --> 00:00:18,530
+your company does it.
+
+10
+00:00:19,730 --> 00:00:21,934
+But you can teach it. Once.
+
+11
+00:00:22,534 --> 00:00:23,705
+That's a Claude skill.
+
+12
+00:00:24,205 --> 00:00:26,541
+A skill is a set of instructions
+
+13
+00:00:26,541 --> 00:00:28,293
+you write once and save.
+
+14
+00:00:28,893 --> 00:00:32,470
+Your colors. Your fonts. Your slide order.
+
+15
+00:00:32,970 --> 00:00:34,141
+It's what you'd give a new
+
+16
+00:00:34,141 --> 00:00:35,493
+colleague in their first week.
+
+17
+00:00:36,692 --> 00:00:37,660
+Here's the difference.
+
+18
+00:00:38,160 --> 00:00:41,302
+Without a skill, every chat starts from
+
+19
+00:00:41,302 --> 00:00:44,766
+zero. You explain, Claude guesses, you fix.
+
+20
+00:00:45,265 --> 00:00:47,418
+With a skill, Claude checks your saved
+
+21
+00:00:47,418 --> 00:00:49,515
+instructions first, and follows them.
+
+22
+00:00:50,015 --> 00:00:51,417
+You don't have to remind it.
+
+23
+00:00:52,617 --> 00:00:54,143
+So how do you make one?
+
+24
+00:00:54,617 --> 00:00:57,356
+You don't write code. You just talk.
+
+25
+00:00:57,917 --> 00:01:00,096
+Open a chat and say: help me make a
+
+26
+00:01:00,096 --> 00:01:02,338
+skill for our company presentations.
+
+27
+00:01:03,517 --> 00:01:05,953
+Claude asks what the skill should cover.
+
+28
+00:01:06,817 --> 00:01:07,916
+Pick your deck types.
+
+29
+00:01:09,417 --> 00:01:12,530
+Then paste your company rules: your colors,
+
+30
+00:01:12,530 --> 00:01:15,715
+your fonts, your logo, and your slide order.
+
+31
+00:01:16,817 --> 00:01:18,148
+Claude writes the skill.
+
+32
+00:01:19,517 --> 00:01:21,274
+Here it is, in plain words.
+
+33
+00:01:22,617 --> 00:01:25,183
+Your colors, your fonts, your logo,
+
+34
+00:01:25,183 --> 00:01:27,309
+and the order of your slides.
+
+35
+00:01:29,017 --> 00:01:31,231
+It even lists what it assumed,
+
+36
+00:01:31,231 --> 00:01:32,486
+so you can check.
+
+37
+00:01:34,017 --> 00:01:35,664
+Happy with it? Save.
+
+38
+00:01:39,164 --> 00:01:40,119
+Now use it.
+
+39
+00:01:40,964 --> 00:01:43,564
+Open a new chat, and type a slash.
+
+40
+00:01:45,964 --> 00:01:47,050
+There's your skill.
+
+41
+00:01:48,264 --> 00:01:49,992
+Pick it, paste your notes,
+
+42
+00:01:49,992 --> 00:01:52,518
+and ask for the quarterly review deck.
+
+43
+00:01:56,164 --> 00:01:58,338
+And this is the kind of deck you get.
+
+44
+00:01:59,364 --> 00:02:01,450
+Your colors. Your fonts.
+
+45
+00:02:01,450 --> 00:02:03,883
+Your logo. Your slide order.
+
+46
+00:02:05,264 --> 00:02:06,535
+Ask again next week,
+
+47
+00:02:06,535 --> 00:02:09,142
+and Claude follows the same instructions.
+
+48
+00:02:11,742 --> 00:02:13,229
+It's not only for decks.
+
+49
+00:02:13,729 --> 00:02:16,114
+Client proposals. Board updates.
+
+50
+00:02:16,114 --> 00:02:17,456
+Training material.
+
+51
+00:02:17,905 --> 00:02:19,273
+Anything you make again
+
+52
+00:02:19,273 --> 00:02:20,760
+and again can be a skill.
+
+53
+00:02:21,961 --> 00:02:23,419
+Now, the honest part.
+
+54
+00:02:23,919 --> 00:02:25,708
+Claude can still get things wrong,
+
+55
+00:02:25,708 --> 00:02:27,813
+so check the numbers before you present.
+
+56
+00:02:28,262 --> 00:02:30,734
+Only use skills from people you trust,
+
+57
+00:02:30,734 --> 00:02:33,662
+because Claude follows whatever a skill says.
+
+58
+00:02:34,162 --> 00:02:35,750
+And never put passwords in one.
+
+59
+00:02:36,250 --> 00:02:38,290
+A skill gives you consistency.
+
+60
+00:02:38,290 --> 00:02:42,031
+It doesn't give you judgment. That part is still yours.
+
+61
+00:02:43,231 --> 00:02:45,471
+If you've ever fixed the same slide twice,
+
+62
+00:02:45,471 --> 00:02:46,857
+you already know what your
+
+63
+00:02:46,857 --> 00:02:48,030
+first skill should be.
+
+64
+00:02:48,630 --> 00:02:51,136
+Pick one deck this week, and teach it once.
+
+65
+00:02:51,737 --> 00:02:54,075
+Follow GrowXQ for the next lesson.

@@ -25,19 +25,19 @@ The owner rejected a voice that "stops abruptly and continues without a full sto
 
 ## Voice choice (ask every video)
 Ask the owner **which provider (Smallest.ai or Sarvam) and which voice name**. Never assume or reuse a past pick. Past picks, for reference only: Smallest.ai `reva` at speed 0.88 (Claude in Chrome, Claude Skills, PPT, launch films); Sarvam `bulbul:v4-flash` speaker `aparna_en_edtech` ("What is a skill?"); Sarvam Bulbul V3 `shubh`, pace about 0.95, temperature about 0.8, en-IN (PowerPoint project).
-1. Make **numbered audition files** of the same sentence in 3-5 candidate voices: `node kit/scripts/voice/tts.mjs say <provider> <voice> auditions/01-<voice>.wav "<sentence>" <speed>` (`voices smallest [filter]` lists voices). This costs little but is still spend: say what you are about to generate first. Present them so the owner can listen; descriptions are not auditions.
+1. Make **numbered audition files** of the same sentence in 3-5 candidate voices: `node "Tools and downloads/growxq-remotion/scripts/voice/tts.mjs" say <provider> <voice> auditions/01-<voice>.wav "<sentence>" <speed>` (`voices smallest [filter]` lists voices). This costs little but is still spend: say what you are about to generate first. Present them so the owner can listen; descriptions are not auditions.
 2. The owner picks. Record provider, model, voice and speed in `script.json` and the production log.
 3. One full generation after GO.
 
 ## Files and commands (kit)
-`kit/src/<slug>/script.json`: `{ provider, voice, speed, scenes: [{ gap: [..], sentences: [..] }] }`. `gap[k]` is the silence after sentence k.
+`Tools and downloads/growxq-remotion/src/<slug>/script.json`: `{ provider, voice, speed, scenes: [{ gap: [..], sentences: [..] }] }`. `gap[k]` is the silence after sentence k.
 ```
-node kit/scripts/lint-script.mjs <slug>          # free: errors and warnings, estimated length
-node kit/scripts/make-vo.mjs <slug> --dry        # free: silent placeholders, real timing maths, lag warnings
-node kit/scripts/make-vo.mjs <slug>              # real generation (only after GO and the voice pick)
-node kit/scripts/make-vo.mjs <slug> 4            # regenerate/re-time only scene 4 (cached sentence files are reused)
+node "Tools and downloads/growxq-remotion/scripts/lint-script.mjs" <slug>          # free: errors and warnings, estimated length
+node "Tools and downloads/growxq-remotion/scripts/make-vo.mjs" <slug> --dry        # free: silent placeholders, real timing maths, lag warnings
+node "Tools and downloads/growxq-remotion/scripts/make-vo.mjs" <slug>              # real generation (only after GO and the voice pick)
+node "Tools and downloads/growxq-remotion/scripts/make-vo.mjs" <slug> 4            # regenerate/re-time only scene 4 (cached sentence files are reused)
 ```
-Writes `kit/public-<slug>/vo/s<N>.wav` and `vo-timing.json` (per scene: total, starts, lens, text). Everything downstream (storyboard timing, captions, SRT, screen shots) is driven from that JSON. The sentence cache means changing only a gap costs nothing.
+Writes `Tools and downloads/growxq-remotion/public-<slug>/vo/s<N>.wav` and `vo-timing.json` (per scene: total, starts, lens, text). Everything downstream (storyboard timing, captions, SRT, screen shots) is driven from that JSON. The sentence cache means changing only a gap costs nothing.
 Keys: `SMALLEST_API_KEY` and `SARVAM_API_KEY` in `~/.growxq/.env` (outside the repo). Never print or paste them. If one appears in chat, tell the owner to rotate it.
 
 ## Reporting after generation

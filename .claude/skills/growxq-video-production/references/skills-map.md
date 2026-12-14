@@ -15,7 +15,7 @@ These skills are installed in the owner's Claude Code (several come from the Edi
 | QA | `qa` | Format, loudness, SFX sync, frame-by-frame visual check. |
 | Encoding | `ffmpeg` | Constant 30 fps, loudness, concat without gaps, baking speed changes. |
 | Script | `humanizer` (every script), `hook-forge` (3 hooks) | Remove AI tells; hook options across psychological angles. |
-| Remotion code | `remotion-best-practices` (+ `kit/src/lib`) | Sequencing, audio, captions, fonts, transitions rules. |
+| Remotion code | `remotion-best-practices` (+ `Tools and downloads/growxq-remotion/src/lib`) | Sequencing, audio, captions, fonts, transitions rules. |
 | Shot planning | `video-shotcraft` | Shot cards and SFX planning with Remotion. Overridden by these rules: keep the GO gate, GrowXQ look, no publish tool, skip author promotion; check licences. |
 | Launch films | `brag`, `product-launch-video`, `saas` | Only for launch/promo films; still under the GO gate and brand rules. |
 | Cards and thumbnails | `frontend-design`, `canva` skills if available | Distinctive designs; thumbnails at packaging. |

@@ -1,6 +1,6 @@
 # What has been made (and what each one taught)
 
-Source for each lives in `examples/src/<name>`, logs in `examples/docs/<name>`. Paths inside the examples are the original author's machine; read them as patterns, not runnable code (the reusable engine is in `kit/`).
+Source for each lives in `Tools and downloads/growxq-remotion/src/<name>`, logs in `Final files/<name>`. Paths inside the examples are the original author's machine; read them as patterns, not runnable code (the reusable engine is in `Tools and downloads/growxq-remotion/`).
 
 | # | Film | Date | Length | Story shape | Status | Key lessons |
 |---|---|---|---|---|---|---|

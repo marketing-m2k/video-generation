@@ -1,0 +1,99 @@
+1
+00:00:00,200 --> 00:00:02,150
+You've explained your report format
+
+2
+00:00:02,150 --> 00:00:03,550
+to AI before.
+
+3
+00:00:03,550 --> 00:00:05,960
+So why are you typing it all again?
+
+4
+00:00:06,267 --> 00:00:07,817
+A skill fixes that.
+
+5
+00:00:07,817 --> 00:00:10,367
+It's a folder of instructions
+
+6
+00:00:10,367 --> 00:00:12,367
+Claude opens when a task needs it,
+
+7
+00:00:12,367 --> 00:00:14,907
+like a checklist for a new joiner.
+
+8
+00:00:15,200 --> 00:00:18,600
+Inside is a file called SKILL.md:
+
+9
+00:00:18,600 --> 00:00:20,550
+a name, when to use it,
+
+10
+00:00:20,550 --> 00:00:21,840
+and your steps.
+
+11
+00:00:22,133 --> 00:00:24,933
+Claude reads the short description first.
+
+12
+00:00:24,933 --> 00:00:26,483
+It opens the rest only when
+
+13
+00:00:26,483 --> 00:00:28,853
+your request matches.
+
+14
+00:00:29,167 --> 00:00:32,617
+To start, turn on code execution in Settings.
+
+15
+00:00:32,617 --> 00:00:34,617
+Then go to Customize, Skills,
+
+16
+00:00:34,617 --> 00:00:37,017
+and switch one on,
+
+17
+00:00:37,017 --> 00:00:38,527
+or upload yours.
+
+18
+00:00:38,833 --> 00:00:41,683
+Say you send a monthly client summary.
+
+19
+00:00:41,683 --> 00:00:44,833
+Save your headings, tone and checks as a skill.
+
+20
+00:00:44,833 --> 00:00:48,033
+Next month, just ask for March's summary.
+
+21
+00:00:48,333 --> 00:00:51,133
+It won't make your numbers right on its own,
+
+22
+00:00:51,133 --> 00:00:52,133
+so check them.
+
+23
+00:00:52,133 --> 00:00:55,773
+And only add skills from people you trust.
+
+24
+00:00:56,067 --> 00:00:59,017
+If you repeat a task every week or month,
+
+25
+00:00:59,017 --> 00:01:00,307
+make it a skill.

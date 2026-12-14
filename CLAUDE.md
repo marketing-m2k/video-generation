@@ -13,7 +13,7 @@ Work the way the owner's team has approved: the owner is the client, you are the
 1. Research with sources, 3 hooks, script (humanizer), storyboard whose time equals the voice length, then the **pre-go package in chat and STOP until the owner says GO**.
 2. Ask for the **voice provider (Smallest.ai or Sarvam) AND voice name** for every video. Auditions, owner picks, one generation. Never reuse a past pick.
 3. Real screens and real tool output; recordings are one continuous take; mocks only as a labelled last resort.
-4. Authored motion in Remotion, never slideshow cards, no crossfades. Propose a theme per video; do not always use black. Official brand in `brand/`.
+4. Authored motion in Remotion, never slideshow cards, no crossfades. Propose a theme per video; do not always use black. Official brand in `Brand assets/`.
 5. No voice gap over about 1.8 s, nothing that scrolls with no voice, text held 2.5-3 s, narrated objects fully in frame.
 6. Parts first (`Final files/<name>/Parts`), join only on GO. Deliverables only in `Final files/<name>/`.
 7. QA with concrete findings from full-size frames and a side-by-side with the reference film. Never approve because files exist.
@@ -23,7 +23,7 @@ Work the way the owner's team has approved: the owner is the client, you are the
 
 ## Quick start
 ```
-cd kit && npm install && node scripts/synth-music.mjs
+cd "Tools and downloads/growxq-remotion" && npm install && node scripts/synth-music.mjs
 node scripts/new-project.mjs my-video "Video title"
 node scripts/lint-script.mjs my-video
 node scripts/make-vo.mjs my-video --dry        # free timing check

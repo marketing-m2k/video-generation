@@ -1,15 +1,15 @@
 node_modules/
 out/
-Final files/
-Raw footage/
-**/public-*/vo/parts/
-**/public-*/footage/*.mp4
-**/public-*/footage/*.mkv
-kit/public/
 .env
 .env.*
 !.env.example
-*.mkv
-*.mov
 *.log
 .DS_Store
+**/public-*/vo/parts/
+**/public-*/footage/
+Tools and downloads/earshot/.venv/
+Final files/*/Parts/*
+!Final files/*/Parts/.gitkeep
+Raw footage/**
+!Raw footage/**/
+!Raw footage/**/.gitkeep

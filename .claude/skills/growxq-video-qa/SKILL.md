@@ -9,14 +9,14 @@ Never approve because files exist. State concrete findings with numbers and fram
 
 ## 1. Mechanical checks
 ```
-node kit/scripts/qa/verify.mjs <slug> "<final.mp4>" "<final.srt>"
+node "Tools and downloads/growxq-remotion/scripts/qa/verify.mjs" <slug> "<final.mp4>" "<final.srt>"
 ```
 Checks: 1920x1080; constant 30 fps (`r_frame_rate` = `avg_frame_rate` = 30/1); runtime equals the voice timeline; loudness about -14 LUFS; true peak below -1 dB; music still present in the last 5 s (end card); no voice gap over 1.8 s; SRT has no split currency or hyphen words, no line over 44 characters, GrowXQ spelled correctly. Any FAIL is blocking.
-Also run `kit/scripts/rec/fps-check.mjs` on screen takes (distinct frames per second, video stream only) when smoothness is in question.
+Also run `Tools and downloads/growxq-remotion/scripts/rec/fps-check.mjs` on screen takes (distinct frames per second, video stream only) when smoothness is in question.
 
 ## 2. Frame review (you, not a tool)
 ```
-node kit/scripts/qa/contact-sheet.mjs "<final.mp4>" <outDir> "[boundary seconds...]"
+node "Tools and downloads/growxq-remotion/scripts/qa/contact-sheet.mjs" "<final.mp4>" <outDir> "[boundary seconds...]"
 ```
 Produces a 15-frame contact sheet and full-size cut-out and cut-in frames at every scene boundary. Open them at full size (the `Read` tool shows images) and check, writing a finding for each:
 - every storyboard shot exists, runtime matches;
