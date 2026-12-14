@@ -23,9 +23,17 @@ Work the way the owner's team has approved: the owner is the client, you are the
 
 ## Quick start
 ```
-cd "Tools and downloads/growxq-remotion" && npm install && node scripts/synth-music.mjs
-node scripts/new-project.mjs my-video "Video title"
-node scripts/lint-script.mjs my-video
-node scripts/make-vo.mjs my-video --dry        # free timing check
+cd "Tools and downloads/growxq-remotion" && npm install && node "Tools and downloads/growxq-remotion/scripts/synth-music.mjs
+node "Tools and downloads/growxq-remotion/scripts/new-project.mjs my-video "Video title"
+node "Tools and downloads/growxq-remotion/scripts/lint-script.mjs my-video
+node "Tools and downloads/growxq-remotion/scripts/make-vo.mjs my-video --dry        # free timing check
 ```
 Needs Node 20+, ffmpeg/ffprobe, and (for recording) Windows PowerShell and Chrome. See `README.md`.
+
+## API keys and voice
+- Before any voice step, check `C:\Users\<user>\.growxq\.env` for `SMALLEST_API_KEY`. If it is missing, ask the teammate for their Smallest.ai key and save it there (never in the repo, never printed). With a Smallest.ai key the house voice is `reva`, model `lightning_v3.1_pro`, speed 0.88. Sarvam is the alternative (`SARVAM_API_KEY`).
+- Still ask provider and voice name once per video, as the rules say.
+
+## Keeping this repo current (admin: marketing-m2k)
+- When the admin gives comments, new rules or changes, update the matching skill under `.claude/skills/growxq-*` (and `feedback-log.md`), commit with a clear message, and push to `origin main` as `marketing-m2k` only.
+- Finished videos go in `Final files/<video>/` with Production log and `QA/`; add them to `references/video-history.md`.
