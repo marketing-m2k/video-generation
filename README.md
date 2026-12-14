@@ -6,8 +6,8 @@ The folders match the owner's working folders, so paths land where they should:
 
 | Folder | What goes in it |
 |---|---|
-| `Reference/` | Reference films only (quality bar: `claude-code-for-complete-beginners.mp4`). Study, never reuse. |
-| `Final files/<video>/` | Finished mp4, SRT, thumbnail, Production log, LICENSES, `QA/` (15-frame contact sheet + measured report) and `Parts/` (per-scene review renders) |
+| `Reference/` | Reference films only (not stored in the repo, see its README) (quality bar: `claude-code-for-complete-beginners.mp4`). Study, never reuse. |
+| `Final files/<video>/` | Finished mp4 (kept local, not in git), SRT, thumbnail, Production log, LICENSES, `QA/` (15-frame contact sheet + measured report) and `Parts/` (per-scene review renders) |
 | `Raw footage/` | Screen-recording takes (`<video>-takes/`). Large; kept local, not committed. |
 | `Brand assets/` | `BRAND.md` and logos |
 | `Tools and downloads/growxq-remotion` | The Remotion engine: `src/lib`, `src/_template`, earlier films' source, scripts, sound effects |

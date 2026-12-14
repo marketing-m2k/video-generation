@@ -13,3 +13,6 @@ Final files/*/Parts/*
 Raw footage/**
 !Raw footage/**/
 !Raw footage/**/.gitkeep
+
+Reference/*.mp4
+Final files/**/*.mp4
