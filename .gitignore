@@ -1,0 +1,15 @@
+node_modules/
+out/
+Final files/
+Raw footage/
+**/public-*/vo/parts/
+**/public-*/footage/*.mp4
+**/public-*/footage/*.mkv
+kit/public/
+.env
+.env.*
+!.env.example
+*.mkv
+*.mov
+*.log
+.DS_Store

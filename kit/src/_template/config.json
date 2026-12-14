@@ -1,0 +1,7 @@
+{
+  "title": "GrowXQ - Template video",
+  "theme": "dark",
+  "pre": [0.2, 0.4, 0.4, 0.4],
+  "tail": [0.8, 0.8, 0.8, 3.6],
+  "chapters": { "names": ["Why", "What", "How"], "map": [0, 1, 2, 2] }
+}

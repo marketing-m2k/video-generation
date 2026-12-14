@@ -1,0 +1,13 @@
+{
+  "lead": 0.2,
+  "scenes": [
+    { "vo": 5.76, "tail": 0.3, "chapter": 0, "caps": [[0, 1.95, "You've explained your report format"], [1.95, 3.35, "to AI before."], [3.35, 5.76, "So why are you typing it all again?"]] },
+    { "vo": 8.64, "tail": 0.3, "chapter": 0, "caps": [[0, 1.55, "A skill fixes that."], [1.55, 4.1, "It's a folder of instructions"], [4.1, 6.1, "Claude opens when a task needs it,"], [6.1, 8.64, "like a checklist for a new joiner."]] },
+    { "vo": 6.64, "tail": 0.3, "chapter": 0, "caps": [[0, 3.4, "Inside is a file called SKILL.md:"], [3.4, 5.35, "a name, when to use it,"], [5.35, 6.64, "and your steps."]] },
+    { "vo": 6.72, "tail": 0.3, "chapter": 0, "caps": [[0, 2.8, "Claude reads the short description first."], [2.8, 4.35, "It opens the rest only when"], [4.35, 6.72, "your request matches."]] },
+    { "vo": 9.36, "tail": 0.3, "chapter": 1, "caps": [[0, 3.45, "To start, turn on code execution in Settings."], [3.45, 5.45, "Then go to Customize, Skills,"], [5.45, 7.85, "and switch one on,"], [7.85, 9.36, "or upload yours."]] },
+    { "vo": 9.2, "tail": 0.3, "chapter": 2, "caps": [[0, 2.85, "Say you send a monthly client summary."], [2.85, 6.0, "Save your headings, tone and checks as a skill."], [6.0, 9.2, "Next month, just ask for March's summary."]] },
+    { "vo": 7.44, "tail": 0.3, "chapter": 3, "caps": [[0, 2.8, "It won't make your numbers right on its own,"], [2.8, 3.8, "so check them."], [3.8, 7.44, "And only add skills from people you trust."]] },
+    { "vo": 4.24, "tail": 3.8, "chapter": 3, "caps": [[0, 2.95, "If you repeat a task every week or month,"], [2.95, 4.24, "make it a skill."]] }
+  ]
+}

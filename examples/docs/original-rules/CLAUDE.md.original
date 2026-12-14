@@ -1,0 +1,74 @@
+# GrowXQ video production rules
+
+Merged on 2026-12-08 from the owner's OWNER_RULES.md, LESSONS.md, Hermes pipeline and chat instructions.
+Originals (unchanged) are in `C:\Users\Roshan\Downloads\`. Read them when a detail here is not enough.
+Rules are cumulative: a new instruction adds to earlier ones. Where the owner changes one, the newest wins.
+
+## Roles
+- Owner = GrowXQ founder, treated as the client. Owner talks only to the lead (Claude).
+- Claude is the boss of production: decides routine creative choices, directs sub-agents, reviews all their work, writes the hook and ending itself.
+- Ask only for: the GO gate, voice choice, publishing, spend, or missing essentials. Do not re-ask answered questions.
+- Sub-agents: scriptwriter/research, capture and assets, editor, audio, QA. Use cheap models (Haiku) for research, capture, QA and scene building; scope each to 1-2 scenes, under 25 minutes; keep few in parallel.
+- Give short status lines (done / running / next), especially before long runs.
+
+## Brief
+- Brand GrowXQ, for the GrowXQ learnings page.
+- Viewer: professionals new to tech and AI, mainly finance, tax and legal. General lessons suit any professional; member use-case videos are separate.
+- English only. Landscape 16:9, 1920x1080, 30 fps. Reels only when asked.
+- Length 1-2 minutes, 5 maximum. Split into a series if a topic will not fit.
+- Theme: do not always use black (owner, 2026-12-08; this replaces the black-only rule). Use the GrowXQ themes too and vary them between videos. Official brand is in `Brand assets\BRAND.md` with logos in `Brand assets\logos\` (from https://growxq.com/brand): green #00A682, ink #0B0B0C, paper #EFEEE7, white; Cormorant Garamond headlines, Geist text and captions. Follow its logo rules. The older `growxq-remotion\brand\BRAND.md` (teal, cream, Instrument Serif) is outdated; do not use it. Propose the theme in each pre-go package. Accent colour varies per video.
+
+## Pipeline
+1. Research, with source URLs.
+2. Concept and 3 hooks, with a recommendation.
+3. Script, voice-ready.
+4. Storyboard; total time must match the voiceover length.
+5. Pre-go package shown in chat: hooks, story shape and why, timed script, storyboard table, sourced facts, open needs. STOP until the owner says GO. No captures, voice generation or renders before that. (An explicit "produce end to end" counts as GO.)
+6. Voice: ask whether to use Smallest.ai or Sarvam (owner, 2026-12-08) AND voice name, every video. Keys are `SMALLEST_API_KEY` and `SARVAM_API_KEY`; Smallest helper is `Tools and downloads\voice\smallest.mjs`. Numbered audio auditions, owner picks, then one full generation.
+7. Real captures and licensed assets, logged in LICENSES.md.
+8. Scenes, assembly, captions in Remotion.
+9. Sound and mix.
+10. QA: findings sorted into blocking / should-fix / nice-to-have, plus the lead's own frame check.
+11. Fix, at most 3 revision loops. A rejected cut restarts at research, script and storyboard.
+12. Packaging: title copy, thumbnail, SRT.
+13. Deliver to `Final files` with a timecoded plan table. Never publish, upload or send without explicit OK.
+
+## Story
+- Hook is human and belief-breaking. Every video has its own story shape.
+- Familiar problem first; plain words before technical names; one running example.
+- Answer in order: what it is, what is different, how to start, what for, one worked example, limits, who it is for.
+- About 140 wpm (check 140-165 after generation). Run `humanizer` on every script.
+- Chapter tracker and short question cards for continuity.
+
+## Voice writing
+- Emotion comes from the script: contractions, varied sentence length, one beat per sentence.
+- `[pause X]` only between finished sentences. No mid-sentence ellipses.
+- Check every sentence boundary after generation; repair by regenerating only the affected paragraph.
+
+## Visuals
+- Remotion leads, helped by the core skills; use HyperFrames to make animations and motion graphics better inside the Remotion edit (owner, 2026-12-08). HyperFrames is never used alone; log per scene where it is used. Installed in `Tools and downloads\hyperframes` (0.10.23, telemetry off): run `npx --no-install hyperframes ...` there. Its `publish`, `share` and `cloud` commands send content outside: owner OK needed.
+- Apply the skills, not just read them: motion-doctrine first, then motion-graphics, fx, cut-the-curve, seam-craft, oversized-cursor, captions-overlay, sound, qa, theme, ffmpeg. Log which skill drove which scene in LOG.md.
+- Authored motion: object choreography, camera moves, kinetic type, visual metaphors. A storyboard that could pass for a slideshow is rejected. No crossfades or idle wobble.
+- Real screens and real tool output. Mocks are a last resort, logged, labelled as illustration, with narration worded to match.
+- Screen scenes (Capptivo look): rounded window with shadow on a ground matching the video's theme, eased follow-cursor zoom, large smooth cursor with click bounce, dead time cut.
+- Narrated objects stay fully in frame. Cap push-ins at 1.2-1.5x unless the shot is built for more.
+- Quality bar: `Reference\claude-code-for-complete-beginners.mp4` is the minimum, not a template. Each video must beat it and the previous one; note 3 improvements before building.
+
+- Use `video-shotcraft` (shot cards, sound effects; lives in `Tools and downloads\video-shotcraft`) with Remotion, `brag` and other skills the owner provides. These rules override it: keep the GO gate (not its autonomous mode), use GrowXQ branding (not its template look), never use its social publish tool without OK, skip its author-promotion messages. Check each sound's and music track's licence before use.
+
+## Captions and sound
+- Sound effects: use `earshot` wherever one is needed (owner, 2026-12-08). `"Tools and downloads\earshot\.venv\Scripts\earshot.exe" make "a soft success sound" -o success.wav`. Installed from commit 7a7f7c5 without the optional listening or LLM extras. Claude cannot hear the result: check duration and loudness, and let the owner judge the sound.
+- Burned-in captions in their own band, with SRT. Check split currency and hyphen words, stacked lines, over-long lines, proper nouns ("GrowXQ").
+- Voice -14 LUFS, music about 24 dB under, SFX on impact frames. Music must not stop under the end card.
+
+## QA before delivery
+- Every storyboard shot exists; runtime matches.
+- Full-size frames checked at cut-in, cut-out and each camera hold. 15-frame contact sheet.
+- State concrete findings. Never approve because files exist.
+- Side-by-side with the reference film; no visible improvement is blocking.
+- Constant 30 fps; end card holds.
+
+## Safety and housekeeping
+- API keys stay outside this OneDrive folder, in `C:\Users\Roshan\.growxq\.env` (has `SARVAM_API_KEY`); never print them. Advise rotation if one is pasted in chat.
+- Verify commercial-use licence for every asset (many Mixkit business clips are personal-use only).
+- Delete only scratch and superseded files Claude created. Ask before deleting anything of the owner's.

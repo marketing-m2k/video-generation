@@ -1,0 +1,23 @@
+{
+  "name": "growxq-video-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Remotion kit and scripts used to produce GrowXQ learning videos. See ../README.md and ../.claude/skills/growxq-video-production.",
+  "scripts": {
+    "new": "node scripts/new-project.mjs",
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.539",
+    "@remotion/google-fonts": "^4.0.539",
+    "@remotion/media": "^4.0.539",
+    "@remotion/transitions": "^4.0.539",
+    "@types/react": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.539",
+    "typescript": "^5.9.0"
+  }
+}

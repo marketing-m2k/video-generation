@@ -1,0 +1,141 @@
+[
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.9,
+   0.8,
+   0.5,
+   0.4
+  ],
+  "sentences": [
+   "Ask Claude for a presentation on Monday.",
+   "It looks fine.",
+   "Ask for the same thing on Thursday, and it looks like it came from a different company.",
+   "Different fonts. Different colors. Different order.",
+   "Claude isn't being careless.",
+   "It just doesn't know how your company does it."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.6,
+   0.5,
+   0.6,
+   0.5
+  ],
+  "sentences": [
+   "But you can teach it. Once.",
+   "That's a Claude skill.",
+   "A skill is a set of instructions you write once and save.",
+   "Your colors. Your fonts. Your slide order.",
+   "It's what you'd give a new colleague in their first week."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "sentences": [
+   "Here's the difference.",
+   "Without a skill, every chat starts from zero. You explain, Claude guesses, you fix.",
+   "With a skill, Claude checks your saved instructions first, and follows them.",
+   "You don't have to remind it."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.474,
+   0.561,
+   1.179,
+   0.864,
+   1.501,
+   1.102,
+   1.369,
+   1.343,
+   1.708,
+   1.531
+  ],
+  "sentences": [
+   "So how do you make one?",
+   "You don't write code. You just talk.",
+   "Open a chat and say: help me make a skill for our company presentations.",
+   "Claude asks what the skill should cover.",
+   "Pick your deck types.",
+   "Then paste your company rules: your colors, your fonts, your logo, and your slide order.",
+   "Claude writes the skill.",
+   "Here it is, in plain words.",
+   "Your colors, your fonts, your logo, and the order of your slides.",
+   "It even lists what it assumed, so you can check.",
+   "Happy with it? Save."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.845,
+   2.4,
+   1.214,
+   3.646,
+   1.026,
+   1.381
+  ],
+  "sentences": [
+   "Now use it.",
+   "Open a new chat, and type a slash.",
+   "There's your skill.",
+   "Pick it, paste your notes, and ask for the quarterly review deck.",
+   "And this is the kind of deck you get.",
+   "Your colors. Your fonts. Your logo. Your slide order.",
+   "Ask again next week, and Claude follows the same instructions."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.45,
+   0.45,
+   0.5
+  ],
+  "sentences": [
+   "It's not only for decks.",
+   "Client proposals. Board updates. Training material.",
+   "Anything you make again and again can be a skill."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.45,
+   0.5,
+   0.5,
+   0.6
+  ],
+  "sentences": [
+   "Now, the honest part.",
+   "Claude can still get things wrong, so check the numbers before you present.",
+   "Only use skills from people you trust, because Claude follows whatever a skill says.",
+   "And never put passwords in one.",
+   "A skill gives you consistency. It doesn't give you judgment. That part is still yours."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.6,
+   0.6
+  ],
+  "sentences": [
+   "If you've ever fixed the same slide twice, you already know what your first skill should be.",
+   "Pick one deck this week, and teach it once.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "speed": 0.88,
+  "scenes": [
+    { "gap": [0.5, 0.6], "sentences": ["Hook: a familiar problem in plain words.", "One belief-breaking line that makes the viewer lean in.", "Then the turn: it does not have to be this way."] },
+    { "gap": [0.6], "sentences": ["What it is, in everyday language.", "What is different from what you know."] },
+    { "gap": [0.6], "sentences": ["How to start, in one step.", "The one running example, worked through."] },
+    { "gap": [0.6, 0.6], "sentences": ["The honest part: what to check yourself.", "Pick one task this week, and try it once.", "Follow GrowXQ for the next lesson."] }
+  ]
+}

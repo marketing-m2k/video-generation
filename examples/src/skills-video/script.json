@@ -1,0 +1,141 @@
+[
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.35,
+   0.35,
+   0.35,
+   0.7,
+   0.35,
+   0.7
+  ],
+  "sentences": [
+   "Every month, you explain the same thing to your AI.",
+   "Use these headings.",
+   "Keep it short.",
+   "Tell the client what's still missing.",
+   "And next month?",
+   "You type it all again.",
+   "What if you only had to say it once?"
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.6,
+   0.45,
+   0.5,
+   0.45
+  ],
+  "sentences": [
+   "That's what a Claude Skill does.",
+   "A skill is a set of instructions you save once.",
+   "It tells Claude how to do one particular job, your way.",
+   "Think of training a new colleague.",
+   "You show them once how your client update is done, and after that, you just ask."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.5
+  ],
+  "sentences": [
+   "You don't even have to remind Claude.",
+   "When you ask for something, it checks your skills, picks the one that fits, and follows it.",
+   "If none of them fit, it answers as usual."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.8,
+   0.6,
+   0.35,
+   0.35,
+   0.35,
+   0.45,
+   0.9,
+   0.7,
+   0.5
+  ],
+  "sentences": [
+   "So how do you make one?",
+   "You just talk to Claude.",
+   "Start by saying: help me make a skill for my monthly client update.",
+   "Claude asks a few questions.",
+   "What should it look like?",
+   "Where do the details come from?",
+   "What tone do you want?",
+   "Which sections do you include?",
+   "You just pick your answers.",
+   "Claude writes the skill, and you save it.",
+   "You don't write any code."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.7,
+   0.8,
+   0.5,
+   0.7,
+   0.5
+  ],
+  "sentences": [
+   "Now it's next month.",
+   "Open a new chat, paste your notes, and type one line: make the client update.",
+   "Look.",
+   "A short email, with every section you picked, from the wins to next month's plan.",
+   "And it flagged the missing bank statement.",
+   "Want to pick the skill yourself?",
+   "Type a slash, then its name."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.45,
+   0.45,
+   0.5
+  ],
+  "sentences": [
+   "What else could be a skill?",
+   "Checking a contract.",
+   "Writing meeting minutes.",
+   "Replying to a client's question.",
+   "Anything you do the same way, again and again."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.7,
+   0.5
+  ],
+  "sentences": [
+   "Two things to remember.",
+   "Claude can still get things wrong, so read it before you send it.",
+   "And only use skills from people you trust.",
+   "Never put passwords in one."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.6,
+   0.6
+  ],
+  "sentences": [
+   "Explain it once, and use it every time.",
+   "Pick one job you repeat, and make your first skill this week.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+]

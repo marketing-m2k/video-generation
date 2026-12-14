@@ -1,0 +1,138 @@
+[
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.6,
+   0.5
+  ],
+  "sentences": [
+   "Ask a normal chatbot to check a client's status on a tax portal.",
+   "It can't. It can't log in, so it can't see what's inside.",
+   "But there's a version that can.",
+   "It works inside your own browser, where you're already logged in."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.4,
+   0.4,
+   0.4
+  ],
+  "sentences": [
+   "That's Claude in Chrome.",
+   "It's an extension, a small add-on, for the Chrome browser.",
+   "Once it's on, Claude sits in a side panel next to any website you have open.",
+   "It can read the page, click buttons, fill in forms, and move between tabs.",
+   "You just say what you want, in plain English."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.4,
+   0.4,
+   0.4
+  ],
+  "sentences": [
+   "Here's the difference.",
+   "Normal Claude only knows what you type or paste into the chat.",
+   "It can't log in to your accounts, so it can't see what's inside them.",
+   "Claude in Chrome works inside the page itself, in your own browser.",
+   "That means it can use the sites you're already logged in to."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.35,
+   0.5,
+   0.35,
+   0.35,
+   0.35,
+   2.8,
+   1
+  ],
+  "sentences": [
+   "So, how do you get it?",
+   "Setup takes about two minutes.",
+   "Open the Chrome Web Store and search for Claude.",
+   "Pick the one from claude dot com, not the look-alikes.",
+   "Click Add to Chrome.",
+   "Chrome shows a long permissions list, because Claude has to read pages to work.",
+   "Then sign in, pin it to your toolbar, and click the icon.",
+   "The side panel opens."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.4,
+   0.9,
+   0.9,
+   4.5,
+   0.4,
+   3,
+   0.9
+  ],
+  "sentences": [
+   "Now a real job.",
+   "Say you're a tax consultant, and a client asks: what do I need to file, and by when?",
+   "Open a tax authority's website. This one is a practice page.",
+   "In the side panel, type: read this page, and list the forms I need with their due dates, as a short checklist.",
+   "Claude reads the page and builds it.",
+   "Next, open a practice form.",
+   "Type fake client details, and say: fill in this form.",
+   "Claude fills in the fields, but it leaves the tax ID blank, because it won't type ID numbers.",
+   "You check everything before you submit."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.45,
+   0.45
+  ],
+  "sentences": [
+   "The same idea works for comparing two vendors' terms side by side.",
+   "Or pulling figures from five tabs into one table.",
+   "Or working inside your email and calendar, wherever you're logged in."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.4,
+   0.4,
+   0.4,
+   0.4,
+   0.45
+  ],
+  "sentences": [
+   "Now the honest part.",
+   "The first time you open it, Claude warns you about the risks.",
+   "It asks before risky steps, and it won't buy things, open accounts, or handle card details.",
+   "It also takes screenshots of what's on your screen, and hidden text on a web page can try to trick it.",
+   "Being logged in works both ways, so be careful which accounts are open.",
+   "So keep an eye on it, and check its work.",
+   "You're still the professional. Claude is the assistant."
+  ]
+ },
+ {
+  "speed": 0.88,
+  "gap": [
+   0.5,
+   0.45
+  ],
+  "sentences": [
+   "If you can describe a task in one sentence, you can try it.",
+   "Pick one boring, repetitive web job this week, and hand it over.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+]
